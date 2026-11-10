@@ -1,5 +1,6 @@
 # Screenshots
 
+
 | Intro | Choose your role |
 | --- | --- |
 | 
@@ -24,7 +25,7 @@
 
  |
 
-| Owner dashboard | Reports |
+| Owner dashboard | Sales dashboard |
 | --- | --- |
 | 
 
@@ -32,8 +33,18 @@
 
  | 
 
-![Reports](docs/reports.jpeg)
+![Sales dashboard](docs/sales-dashboard.jpeg)
 
  |
 
-The main README shows them automatically.
+| Add product | Reports |
+| --- | --- |
+| 
+
+![Add product](docs/add-project.jpeg)
+
+ | 
+
+![Reports](docs/report.jpeg)
+
+ |
